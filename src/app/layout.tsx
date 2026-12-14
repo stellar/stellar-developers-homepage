@@ -3,6 +3,7 @@ import Script from "next/script";
 import { Inter, Inconsolata } from "next/font/google";
 import "@stellar/design-system/build/styles.min.css";
 import "./globals.css";
+import { AnnouncementBar } from "@/components/shell/AnnouncementBar";
 import { Header } from "@/components/shell/Header";
 import { Footer } from "@/components/shell/Footer";
 
@@ -39,7 +40,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body className="min-h-full flex flex-col">
         <a href="#main" className="skip-link">Skip to content</a>
-        {/* Announcement bar hidden for now (not in the 10/09 deck). Re-enable by rendering <AnnouncementBar /> here. */}
+        <AnnouncementBar />
         <Header />
         <main id="main" className="flex-1">{children}</main>
         <Footer />
